@@ -20,9 +20,10 @@ DOMAIN-KEYWORD,moomoo
 # 富途/騰訊雲 IP（相對明確的 Futu 專用段）
 IP-CIDR,43.154.0.0/16,no-resolve
 IP-CIDR,150.109.0.0/16,no-resolve
-# 富途牛牛純 IP 補充（廣東移動 /24 覆蓋同段輪換；其餘大陸 IP 維持 /32 避免誤傷）
+# 富途牛牛純 IP 補充（廣東移動/騰訊雲大陸 /24 覆蓋同段輪換）
 IP-CIDR,120.233.50.0/24,no-resolve
-IP-CIDR,42.193.128.62/32,no-resolve
+IP-CIDR,42.193.128.0/24,no-resolve
+IP-CIDR,119.91.243.0/24,no-resolve
 # 富途海外騰訊雲/阿里雲純 IP（/24 覆蓋）
 IP-CIDR,43.129.151.0/24,no-resolve
 IP-CIDR,43.132.107.0/24,no-resolve
